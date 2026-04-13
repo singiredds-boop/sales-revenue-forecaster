@@ -1,0 +1,8 @@
+prophet
+lightgbm
+streamlit
+pandas
+jupyter
+matplotlib
+numpy
+pandas
